@@ -1,0 +1,66 @@
+{
+  "note": "工作台文案走查试点用 mock 页面集：3 个页面、虚构测试数据，不含任何真实会员信息。",
+  "pages": [
+    {
+      "id": "01-概览-工作台首页",
+      "menu": "概览",
+      "page": "工作台首页",
+      "route": "/workbench",
+      "elements": [
+        {"kind": "动作", "block": "页头", "path": "页头/右侧按钮", "text": "新增"},
+        {"kind": "动作", "block": "待办卡片", "path": "待办卡片/右上角", "text": "创建"},
+        {"kind": "动作", "block": "待办列表行", "path": "待办列表/行尾", "text": "添加子项"},
+        {"kind": "字段", "block": "待办表格", "path": "待办表格/表头", "text": "owner"},
+        {"kind": "字段", "block": "待办表格", "path": "待办表格/表头", "text": "created_by"},
+        {"kind": "状态", "block": "待办卡片", "path": "待办卡片/状态列", "text": "状态 3"},
+        {"kind": "空态", "block": "我的待办", "path": "我的待办/空态", "text": "暂无数据"},
+        {"kind": "提示", "block": "保存结果", "path": "页顶全局 toast", "text": "操作失败"},
+        {"kind": "错误态", "block": "通知计数器", "path": "消息通知/加载失败", "text": "Error 500"},
+        {"kind": "状态", "block": "待办卡片", "path": "待办卡片/日期", "text": "2026/12/13"},
+        {"kind": "状态", "block": "待办卡片", "path": "待办卡片/日期", "text": "12月13日"}
+      ]
+    },
+    {
+      "id": "02-会员-会员列表",
+      "menu": "会员",
+      "page": "会员列表",
+      "route": "/member/list",
+      "elements": [
+        {"kind": "动作", "block": "筛选区", "path": "筛选区/右侧按钮", "text": "查询"},
+        {"kind": "动作", "block": "筛选区", "path": "筛选区/搜索框", "text": "查找会员"},
+        {"kind": "动作", "block": "页头", "path": "页头/主按钮", "text": "新建"},
+        {"kind": "动作", "block": "批量操作条", "path": "批量操作条/删除", "text": "删除所选"},
+        {"kind": "动作", "block": "批量操作条", "path": "批量操作条/导出", "text": "导出"},
+        {"kind": "动作", "block": "批量操作条", "path": "批量操作条/导出下拉", "text": "保存为 Excel"},
+        {"kind": "动作", "block": "行内", "path": "会员行/操作列", "text": "移除"},
+        {"kind": "字段", "block": "会员表格", "path": "会员表格/表头", "text": "归属人"},
+        {"kind": "字段", "block": "会员表格", "path": "会员表格/表头", "text": "跟进人"},
+        {"kind": "提示", "block": "二次确认", "path": "批量删除/确认弹窗", "text": "确定"},
+        {"kind": "空态", "block": "会员表格", "path": "会员表格/筛选无结果", "text": "暂无数据"},
+        {"kind": "错误态", "block": "列表加载", "path": "会员表格/加载失败", "text": "org_id"},
+        {"kind": "状态", "block": "会员表格", "path": "会员表格/金额列", "text": "¥1,200"},
+        {"kind": "状态", "block": "会员详情链接", "path": "会员表格/金额 tooltip", "text": "1200元"}
+      ]
+    },
+    {
+      "id": "03-资源-资源审核",
+      "menu": "资源",
+      "page": "资源审核",
+      "route": "/resource/audit",
+      "elements": [
+        {"kind": "动作", "block": "筛选区", "path": "筛选区/按钮", "text": "查询"},
+        {"kind": "动作", "block": "行内", "path": "审核行/操作列", "text": "提交"},
+        {"kind": "动作", "block": "审核弹窗", "path": "审核弹窗/底部主按钮", "text": "提交"},
+        {"kind": "动作", "block": "审核弹窗", "path": "审核弹窗/底部次按钮", "text": "保存"},
+        {"kind": "动作", "block": "行内", "path": "审核行/下架", "text": "下架"},
+        {"kind": "动作", "block": "行内", "path": "审核行/禁用", "text": "禁用"},
+        {"kind": "字段", "block": "审核表格", "path": "审核表格/表头", "text": "owner"},
+        {"kind": "提示", "block": "审核冲突", "path": "审核提交失败/弹窗", "text": "409 Conflict"},
+        {"kind": "提示", "block": "审核冲突", "path": "审核提交失败/弹窗副文案", "text": "UNIQUE constraint failed: resource.code"},
+        {"kind": "空态", "block": "待审核列表", "path": "待审核列表/空态", "text": "暂无数据"},
+        {"kind": "错误态", "block": "详情抽屉", "path": "资源详情/加载失败", "text": "操作失败"},
+        {"kind": "状态", "block": "审核行", "path": "审核行/状态列", "text": "状态 3"}
+      ]
+    }
+  ]
+}
